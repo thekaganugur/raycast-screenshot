@@ -19,10 +19,14 @@
     "rules": {
       "preset": "all",
       "correctness": {
-        "noNodejsModules": "off"
+        "noNodejsModules": "off",
+        "noSolidDestructuredProps": "off",
+        "useImportExtensions": "off",
+        "useQwikValidLexicalScope": "off"
       },
       "performance": {
-        "noJsxPropsBind": "off"
+        "noJsxPropsBind": "off",
+        "useSolidForComponent": "off"
       },
       "style": {
         "noDefaultExport": "off"

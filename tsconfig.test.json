@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["src/capture.ts", "tests/**/*.ts"],
+  "compilerOptions": {
+    "declaration": false,
+    "noEmit": false,
+    "outDir": "test-dist",
+    "rootDir": ".",
+    "sourceMap": false
+  }
+}
