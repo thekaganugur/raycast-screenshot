@@ -35,7 +35,7 @@
       "type": "directory",
       "title": "Save Folder",
       "description": "Where saved screenshots are written.",
-      "required": false
+      "required": true
     },
     {
       "name": "format",

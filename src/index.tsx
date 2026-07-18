@@ -1,16 +1,6 @@
 import { join } from "node:path";
 
-import {
-  Action,
-  ActionPanel,
-  closeMainWindow,
-  getPreferenceValues,
-  Icon,
-  List,
-  openExtensionPreferences,
-  showToast,
-  Toast,
-} from "@raycast/api";
+import { Action, ActionPanel, closeMainWindow, getPreferenceValues, Icon, List, showToast, Toast } from "@raycast/api";
 import { execa } from "execa";
 
 import { type CaptureTarget, type Result, type ScreenshotFormat, screencaptureArguments } from "./capture";
@@ -26,7 +16,7 @@ const resultTitles: Record<Result, string> = {
 interface Preferences {
   defaultResult: Result;
   format: ScreenshotFormat;
-  saveFolder?: string;
+  saveFolder: string;
 }
 
 const targets: Array<{ target: CaptureTarget; title: string; icon: Icon }> = [
@@ -46,17 +36,8 @@ function screenshotFileName(format: ScreenshotFormat, now = new Date()): string 
 }
 
 async function takeScreenshot(target: CaptureTarget, result: Result, preferences: Preferences) {
-  if (result === "save" && !preferences.saveFolder) {
-    await showToast({
-      style: Toast.Style.Animated,
-      title: "Choose a Save Folder in preferences",
-    });
-    await openExtensionPreferences();
-    return;
-  }
-
   let file: string | undefined;
-  if (result === "save" && preferences.saveFolder) {
+  if (result === "save") {
     file = join(preferences.saveFolder, screenshotFileName(preferences.format));
   }
 

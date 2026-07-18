@@ -21,7 +21,7 @@ The user-selected, changeable result for Enter on every Capture Target. The avai
 _Avoid_: primary action, default destination
 
 **Save Folder**:
-The persistent, changeable user-configured folder where the Save result writes timestamp-named screenshot files. When it is unset, Save opens Raycast preferences and the user reruns the Screenshot Command after choosing it.
+The persistent, changeable user-configured folder where the Save result writes timestamp-named screenshot files. Raycast requires it during initial setup before the Screenshot Command opens.
 _Avoid_: desktop, output path
 
 **Screenshot Format**:
