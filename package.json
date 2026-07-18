@@ -1,0 +1,40 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "screenshot",
+  "title": "Screenshot",
+  "description": "Better native screenshot UX",
+  "icon": "command-icon.png",
+  "author": "thekaganugur",
+  "categories": [
+    "Productivity",
+    "Media",
+    "Design Tools"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Detail",
+      "description": "Template with a plain detail view",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.40.3",
+    "execa": "^6.1.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.4",
+    "@types/node": "16.10.3",
+    "@types/react": "18.0.9",
+    "typescript": "^4.4.3"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "biome check --write .",
+    "lint": "biome check .",
+    "verify": "npm run lint && tsc --noEmit && npm run build",
+    "publish": "ray publish"
+  }
+}
