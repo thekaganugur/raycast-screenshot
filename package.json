@@ -2,7 +2,7 @@
   "$schema": "https://www.raycast.com/schemas/extension.json",
   "name": "screenshot",
   "title": "Screenshot",
-  "description": "Better native screenshot UX",
+  "description": "Fast, discoverable native macOS screenshot capture",
   "icon": "command-icon.png",
   "author": "thekaganugur",
   "categories": [
@@ -60,7 +60,7 @@
     {
       "name": "index",
       "title": "Screenshot",
-      "description": "Capture an area, window, or whole screen",
+      "description": "Capture an area, window, or whole screen to clipboard or a file",
       "mode": "view"
     }
   ],
