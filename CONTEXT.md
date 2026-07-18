@@ -29,5 +29,5 @@ The user-selected Raycast preference for the file format used by the Save result
 _Avoid_: image type
 
 **Capture Completion**:
-The end of a successful capture, when the entire Raycast window is hidden and the selected result is available. It shows a subtle success confirmation; a failed capture instead shows a brief error.
+The end of a successful capture, when the entire Raycast window is hidden and the selected result is available. A failed capture instead shows a brief error.
 _Avoid_: return to root, confirmation screen

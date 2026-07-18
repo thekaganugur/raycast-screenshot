@@ -45,7 +45,6 @@ async function takeScreenshot(target: CaptureTarget, result: Result, preferences
 
   try {
     await execa(screencapture, screencaptureArguments(target, result, file, preferences.format));
-    await showToast({ title: "Screenshot captured" });
   } catch (error) {
     let message = String(error);
     if (error instanceof Error) {
